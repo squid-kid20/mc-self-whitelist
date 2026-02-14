@@ -1,0 +1,7 @@
+{
+    "url": "<insert URL here>",
+    "separator": ",",
+    "column": 0,
+    "command": "echo whitelist {}",
+    "whitelist_file": "whitelist.json"
+}
