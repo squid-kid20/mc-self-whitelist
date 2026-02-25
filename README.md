@@ -98,6 +98,7 @@ This is an example `config.json`:
    [Timer]
    OnBootSec=30sec
    OnUnitActiveSec=30sec
+   Persistent=true
 
    [Install]
    WantedBy=multi-user.target
